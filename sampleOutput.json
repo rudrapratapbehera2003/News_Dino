@@ -1,0 +1,266 @@
+{
+    "status": "ok",
+    "totalResults": 36,
+    "articles": [
+    {
+    "source": {
+    "id": null,
+    "name": "BBC News"
+    },
+    "author": null,
+    "title": "New XEC Covid variant: What are the symptoms and is it spreading in the UK? - BBC.com",
+    "description": "XEC has some new mutations that might help it spread this autumn, scientists say.",
+    "url": "https://www.bbc.com/news/articles/c1jddenj5p5o",
+    "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/cf09/live/95c52c30-741f-11ef-9423-ff8d003051c7.jpg",
+    "publishedAt": "2024-09-20T10:37:31Z",
+    "content": "People have started catching a new Covid variant that could soon take off and become the dominant type, according to scientists. \r\nIdentified in Germany, in June, cases of the XEC variant have since … [+3084 chars]"
+    },
+    {
+    "source": {
+    "id": "google-news",
+    "name": "Google News"
+    },
+    "author": "The New York Times",
+    "title": "Israel Strikes Lebanon as Hezbollah Vows Retaliation for Pager Attacks: Live Updates - The New York Times",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ma2h6dnliU1JzSmMzS0VDaVZWM1lYc0pIWGJpMG85V1l0TUFTbkdVN3F2UEtlSFNqd2wwNzd3aEtWS2tTdHhNaVZXYkVFZHNsVXhhMVhzSTNKbnVTdXlLUWtlODZsSU9FTF9IRVlQRVc1aTVFRFJnTklvTGMxdw?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2024-09-20T10:18:37Z",
+    "content": null
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "[Removed]"
+    },
+    "author": null,
+    "title": "[Removed]",
+    "description": "[Removed]",
+    "url": "https://removed.com",
+    "urlToImage": null,
+    "publishedAt": "2024-09-20T09:31:17Z",
+    "content": "[Removed]"
+    },
+    {
+    "source": {
+    "id": "cnn",
+    "name": "CNN"
+    },
+    "author": "Laura Paddison",
+    "title": "Scientists looked deep beneath the Doomsday Glacier. What they found spells potential disaster for the planet - CNN",
+    "description": "Scientists using ice-breaking ships and underwater robots have found the Thwaites Glacier is melting at an accelerating rate and could be on an irreversible path to collapse.",
+    "url": "https://www.cnn.com/2024/09/20/climate/doomsday-glacier-thwaites-melt-sea-level-rise/index.html",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/thwaites-glacier-2019-by-robert-larter-1.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2024-09-20T09:00:00Z",
+    "content": "Scientists using ice-breaking ships and underwater robots have found the Thwaites Glacier in Antarctica is melting at an accelerating rate and could be on an irreversible path to collapse, spelling c… [+4480 chars]"
+    },
+    {
+    "source": {
+    "id": "fox-news",
+    "name": "Fox News"
+    },
+    "author": "Christina Coulter",
+    "title": "Trump assassination attempt: Suspect Ryan Routh played 'cat and mouse' with police, expert says - Fox News",
+    "description": "Suspected would-be Trump assassin Ryan Routh seems like “someone who is constantly trying to poke somebody and see what their response is going to be,\" former FBI special agent said.",
+    "url": "https://www.foxnews.com/us/trump-assassination-attempt-suspect-ryan-routh-played-cat-mouse-police-expert-says",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2024/09/Routh-image.jpg",
+    "publishedAt": "2024-09-20T08:00:00Z",
+    "content": "Join Fox News for access to this content\r\nPlus special access to select articles and other premium content with your account - free of charge.\r\nBy entering your email and pushing continue, you are ag… [+5329 chars]"
+    },
+    {
+    "source": {
+    "id": "cnn",
+    "name": "CNN"
+    },
+    "author": "Homero De la Fuente",
+    "title": "Los Angeles Dodgers’ Shohei Ohtani becomes first player to join 50-50 club - CNN",
+    "description": "Los Angeles Dodgers superstar Shohei Ohtani etched his name in Major League Baseball history on Thursday, becoming the inaugural member of the 50-50 club against the Miami Marlins.",
+    "url": "https://www.cnn.com/2024/09/19/sport/shohei-ohtani-50-50/index.html",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2173206177.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2024-09-20T07:44:00Z",
+    "content": "Los Angeles Dodgers superstar Shohei Ohtani etched his name in Major League Baseball history on Thursday, becoming the inaugural member of the 50-50 club against the Miami Marlins.\r\nA 50-50 season co… [+4946 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "BBC News"
+    },
+    "author": null,
+    "title": "Israel says 100 Hezbollah rocket launchers hit in southern Lebanon - BBC.com",
+    "description": "Extensive Israeli air strikes come after Hezbollah vowed to retaliate over deadly exploding device attacks blamed on Israel.",
+    "url": "https://www.bbc.com/news/articles/cwyl8v1z1zeo",
+    "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/83f3/live/608f7af0-76ec-11ef-93ae-3f6cf1608473.jpg",
+    "publishedAt": "2024-09-20T05:26:09Z",
+    "content": "Israel has carried out extensive air strikes on southern Lebanon, saying its warplanes have hit more than 100 Hezbollah rocket launchers and other \"terrorist sites\" including a weapons storage facili… [+6702 chars]"
+    },
+    {
+    "source": {
+    "id": "associated-press",
+    "name": "Associated Press"
+    },
+    "author": "BRUCE SCHREINER",
+    "title": "Kentucky sheriff charged in killing of judge at courthouse - The Associated Press",
+    "description": "Authorities say a judge in a rural Kentucky county was shot and killed at the local courthouse on Thursday. The local sheriff has been charged with murder in the slaying. The governor says the judge was fatally shot in his chambers. Police say the sheriff ope…",
+    "url": "https://apnews.com/article/courthouse-shooting-kentucky-f93419fff14202a88e28b5ea49b26810",
+    "urlToImage": "https://dims.apnews.com/dims4/default/1d7f597/2147483647/strip/true/crop/3150x1772+0+164/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F40%2Fdf%2F40e602a5e5eee2efee35920e413d%2Fb3e1e7c4f8a54a6088a0bb68d065bbea",
+    "publishedAt": "2024-09-20T05:26:00Z",
+    "content": "FRANKFORT, Ky. (AP) A judge in a rural Kentucky county was shot and killed in his courthouse chambers Thursday, and the local sheriff was charged with murder in the slaying, police said.\r\nThe prelimi… [+2860 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "YouTube"
+    },
+    "author": null,
+    "title": "Garrett Wilson & Allen Lazard on Aaron Rodgers' performance in Jets dominant win over the Pats | SNY - SNY",
+    "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "url": "https://www.youtube.com/",
+    "urlToImage": "https://www.youtube.com/img/desktop/yt_1200.png",
+    "publishedAt": "2024-09-20T05:15:35Z",
+    "content": null
+    },
+    {
+    "source": {
+    "id": "the-wall-street-journal",
+    "name": "The Wall Street Journal"
+    },
+    "author": "Georgi Kantchev, Roque Ruiz",
+    "title": "Why Putin’s Attempt to Rewire Global Trade Is Faltering, in Charts and Maps - The Wall Street Journal",
+    "description": "Moscow redirected oil sales, but forging new routes for other commodities proves difficult amid high costs and U.S. sanctions",
+    "url": "https://www.wsj.com/world/russia/putin-russia-trade-routes-charts-maps-921aa78b",
+    "urlToImage": "https://images.wsj.net/im-22931709/social",
+    "publishedAt": "2024-09-20T04:02:00Z",
+    "content": "In the economic blowback from its invasion of Ukraine, Russia sought to pivot away from trade with the West and \r\nbuild new sanctions-defying links with the Asian powerhouses China and India.Two-and-… [+564 chars]"
+    },
+    {
+    "source": {
+    "id": "politico",
+    "name": "Politico"
+    },
+    "author": "POLITICO",
+    "title": "Vivek Ramaswamy finally found a conspiracy theory even he can’t get behind - POLITICO",
+    "description": null,
+    "url": "https://www.politico.com/news/2024/09/20/vivek-ramaswamy-town-hall-springfield-ohio-00180180",
+    "urlToImage": null,
+    "publishedAt": "2024-09-20T04:00:50Z",
+    "content": null
+    },
+    {
+    "source": {
+    "id": "cbs-news",
+    "name": "CBS News"
+    },
+    "author": "Jacob Rosen, Olivia Rinaldi",
+    "title": "Trump rails against Jewish Americans who don't vote for him in speech focused on antisemitism - CBS News",
+    "description": "Former President Trump said if he doesn't win in November, \"the Jewish people would really have a lot to do with that if that happens.\"",
+    "url": "https://www.cbsnews.com/news/donald-trump-jewish-voters-antisemitism/",
+    "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/09/20/1204c4a8-17cb-4aea-b81d-5f21d6cab73e/thumbnail/1200x630/678867e9692ce5cbfeab0e8a7042ebef/gettyimages-2173243247.jpg?v=159d4576ec63c034c87559bf5085176a",
+    "publishedAt": "2024-09-20T03:59:31Z",
+    "content": "Washington, D.C. — Former President Donald Trump criticized Jewish Americans who don't vote for him in speeches aimed at addressing antisemitism Thursday night in Washington D.C., while claiming that… [+2518 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "New York Post"
+    },
+    "author": "Diana Glebova",
+    "title": "Kamala Harris gets called out by Oprah Winfrey for dodging question at Michigan campaign event, again offers no proposals - New York Post ",
+    "description": "Kamala Harris on Thursday night attended a star-studded event hosted by Oprah Winfrey, who called out the vice president for repeatedly dodging policy questions posed by the audience.",
+    "url": "https://nypost.com/2024/09/19/us-news/kamala-harris-gets-called-out-by-oprah-winfrey-for-dodging-question-at-michigan-campaign-event-again-offers-no-proposals/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2024/09/90029908.jpg?quality=75&strip=all&w=1024",
+    "publishedAt": "2024-09-20T03:40:00Z",
+    "content": "WASHINGTON — Kamala Harris on Thursday night attended a star-studded campaign event hosted by Oprah Winfrey, who was forced to nudge the vice president to get to the point during a rambling response … [+3742 chars]"
+    },
+    {
+    "source": {
+    "id": "espn",
+    "name": "ESPN"
+    },
+    "author": "Rich Cimini, Mike Reiss",
+    "title": "Aaron Rodgers dazzles in Jets home-opening win over Patriots - ESPN",
+    "description": "The Jets were in control all night, outgaining the Patriots 400-139.",
+    "url": "https://www.espn.com/nfl/story/_/id/41334243/aaron-rodgers-dazzles-new-york-jets-win-new-england-patriots",
+    "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0920%2Fr1389129_1296x729_16%2D9.jpg",
+    "publishedAt": "2024-09-20T03:00:00Z",
+    "content": "Sep 19, 2024, 11:25 PM ET\r\nEAST RUTHERFORD, N.J. -- The New York Jets rolled to their second victory of the season on Thursday night against the New England Patriots, 24-3. Jets quarterback Aaron Rod… [+6038 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "Variety"
+    },
+    "author": "Diego Ramos Bechara",
+    "title": "‘Squid Game’ Season 2 Teaser: Gi-hun and More Contestants Are Back for New Games and a Cash Prize - Variety",
+    "description": "Netflix has released the first trailer for the second season of its bloody game-show drama \"Squid Game,\" starring Lee Jung-jae and Lee Byung-hun.",
+    "url": "https://variety.com/2024/tv/trailers/squid-game-season-2-trailer-netflix-1235924715/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2024/09/squid-game-season-2.jpg?w=1000&h=563&crop=1",
+    "publishedAt": "2024-09-20T02:00:00Z",
+    "content": "“Squid Game” is back and Netflix has released the first teaser for its hotly anticipated second season. The footage comes as the final reveal of the streamer’s annual Geeked Week fan event.  \r\nThe te… [+1939 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "mySA"
+    },
+    "author": "Katy Barber",
+    "title": "A second 'mini' moon is coming into Earth's orbit, but not for long - mySA",
+    "description": "he Asteroid 2024 PT5 was discovered in August, along with its calculated trajectory to become the Earth's second \"mini-moon.\"",
+    "url": "https://www.mysanantonio.com/lifestyle/outdoors/article/asteroid-2024-pt5-mini-moon-19774118.php",
+    "urlToImage": "https://s.hdnux.com/photos/01/43/13/63/26000633/3/rawImage.jpg",
+    "publishedAt": "2024-09-20T01:46:21Z",
+    "content": "Earth and moon.\r\nphotovideostock/Getty Images\r\nEarth's orbit is about to have a visitor, according to reports published by the Institute of Physics. The asteroid 2024 PT5 was discovered in August, al… [+2154 chars]"
+    },
+    {
+    "source": {
+    "id": "bleacher-report",
+    "name": "Bleacher Report"
+    },
+    "author": "Paul Kasabian",
+    "title": "WNBA Playoff Bracket 2024: Full Schedule and Matchups For Entire Postseason - Bleacher Report",
+    "description": "The WNBA playoff bracket is officially set after the final seeds were decided on Thursday. The day began with the Atlanta Dream, Chicago Sky and Washington…",
+    "url": "https://bleacherreport.com/articles/10136078-wnba-playoff-bracket-2024-full-schedule-and-matchups-for-entire-postseason",
+    "urlToImage": "https://media.bleacherreport.com/image/upload/c_fill,g_faces,w_3800,h_2000,q_95/v1726793855/fx6forzyxox5gltx7qzh.jpg",
+    "publishedAt": "2024-09-20T01:41:15Z",
+    "content": "Bleacher Report\r\nThe WNBA playoff bracket is officially set after the final seeds were decided on Thursday.\r\nThe day began with the Atlanta Dream, Chicago Sky and Washington Mystics all alive for the… [+7488 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "KTRK-TV"
+    },
+    "author": "Shannon Ryan",
+    "title": "Deer Park pipeline fire brings back memories for La Porte family suing CenterPoint for 2022 explosion in their home - ABC13 Houston",
+    "description": "This week's pipeline explosion in Deer Park brought back painful memories for one La Porte family suing CenterPoint for an explosion in their home that left them with serious burn injuries.",
+    "url": "https://abc13.com/post/deer-park-pipeline-fire-brings-back-memories-la-porte-family-suing-centerpoint-2022-explosion-home/15327482/",
+    "urlToImage": "https://cdn.abcotvs.com/dip/images/15327749_092024-ktrk-sry-family-sues-centerpoint-over-home-explosion-img.jpg?w=1600",
+    "publishedAt": "2024-09-20T01:20:22Z",
+    "content": "LA PORTE, Texas (KTRK) -- When a pipeline explosion shot flames hundreds of feet into the sky in La Porte earlier this week, Patricia Harkins told ABC13 she \"had such a bad anxiety attack\" that she v… [+5876 chars]"
+    },
+    {
+    "source": {
+    "id": "cnn",
+    "name": "CNN"
+    },
+    "author": "Eric Bradner",
+    "title": "Harris campaign highlights Trump’s past praise for Mark Robinson as CNN report roils battleground North Carolina - CNN",
+    "description": "Donald Trump’s campaign declined to comment Thursday on whether North Carolina Lt. Gov. Mark Robinson, whom the former president once described as “Martin Luther King on steroids,” should drop out of the battleground state’s race for governor.",
+    "url": "https://www.cnn.com/2024/09/19/politics/north-carolina-governor-mark-robinson/index.html",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2158620606.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2024-09-20T01:15:00Z",
+    "content": "Donald Trumps campaign declined to say Thursday whether North Carolina Lt. Gov. Mark Robinson, whom the former president once described as Martin Luther King on steroids, should drop out of the battl… [+7067 chars]"
+    },
+    {
+    "source": {
+    "id": null,
+    "name": "Barron's"
+    },
+    "author": "Barron's",
+    "title": "Warren Buffett’s Berkshire Hathaway Sells More Bank of America Stock. Here’s How Much It Has Left. - Barron's",
+    "description": null,
+    "url": "https://www.barrons.com/articles/warren-buffett-berkshire-hathaway-sells-bank-of-america-stock-fd5a4ccd",
+    "urlToImage": null,
+    "publishedAt": "2024-09-20T01:01:00Z",
+    "content": null
+    }
+    ]
+    }
